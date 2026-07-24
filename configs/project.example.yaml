@@ -1,0 +1,15 @@
+project_name: COSMOS OliForge
+description: Target-agnostic scaffold with per-target YAML configs.
+target_configs:
+  - configs/targets/ala1_like.yaml
+  - configs/targets/alis.yaml
+run:
+  run_root: runs
+  prepared_root: data/prepared
+  dry_run: true
+  mock_mode: true
+backend:
+  rfdiffusion_repo: external/RFdiffusion
+  proteinmpnn_repo: external/ProteinMPNN
+  colabfold_executable: colabfold_batch
+  require_gpu: false

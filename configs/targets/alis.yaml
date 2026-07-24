@@ -1,0 +1,35 @@
+identifier: alis
+gene_id: COSMOS_gene_ala_cdc50
+protein_name: ALIS / CDC50-like target
+sequence_path: /Users/vinayantiruvellore/Documents/COSMOS OliForge Addon/data/raw/sequences/alis.fasta
+structure:
+  path: /Users/vinayantiruvellore/Documents/COSMOS OliForge Addon/data/raw/structures/alis/alis_alphafold_model_0.cif
+  chain_id: A
+  confidence_note: Full-length AlphaFold Server model imported without automatic cropping.
+  metadata:
+    source: alphafold_server
+    selected_model_index: 0
+    selection_mode: highest_ranking_score_then_lowest_index
+    summary_confidence_path: /Users/vinayantiruvellore/Documents/COSMOS OliForge Addon/data/raw/structures/alis/alphafold_summary_confidences_0.json
+    full_data_path: /Users/vinayantiruvellore/Documents/COSMOS OliForge Addon/data/raw/structures/alis/alphafold_full_data_0.json
+    bundle_metadata_path: /Users/vinayantiruvellore/Documents/COSMOS OliForge Addon/data/raw/structures/alis/alphafold_bundle_metadata.json
+hotspots: []
+notes:
+- No hotspots are defined yet. Binder generation must remain blocked until explicit
+  residues are supplied.
+- No automatic domain crop was applied. Full-length ALIS is preserved until an explicit
+  crop is chosen.
+excluded_residues: []
+example_only: false
+metadata:
+  source_bundle_dir: /Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50
+  imported_on: '2026-07-21'
+  source_job_name: COSMOS gene ALA CDC50
+  selected_model_index: 0
+  selection_details:
+    selection_mode: highest_ranking_score_then_lowest_index
+    selected_model_index: 0
+    selected_ranking_score: 0.88
+    tied_model_indices:
+    - 0
+    - 1

@@ -1,0 +1,67 @@
+{
+  "job_name": "COSMOS gene ALA CDC50",
+  "sequence_length": 346,
+  "selection": {
+    "selection_mode": "highest_ranking_score_then_lowest_index",
+    "selected_model_index": 0,
+    "selected_ranking_score": 0.88,
+    "tied_model_indices": [
+      0,
+      1
+    ]
+  },
+  "available_models": [
+    {
+      "model_index": 0,
+      "model_path": "/Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50/fold_cosmos_gene_ala_cdc50_model_0.cif",
+      "summary_path": "/Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50/fold_cosmos_gene_ala_cdc50_summary_confidences_0.json",
+      "ranking_score": 0.88,
+      "ptm": 0.79,
+      "fraction_disordered": 0.18,
+      "has_clash": false,
+      "full_data_path": "/Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50/fold_cosmos_gene_ala_cdc50_full_data_0.json"
+    },
+    {
+      "model_index": 1,
+      "model_path": "/Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50/fold_cosmos_gene_ala_cdc50_model_1.cif",
+      "summary_path": "/Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50/fold_cosmos_gene_ala_cdc50_summary_confidences_1.json",
+      "ranking_score": 0.88,
+      "ptm": 0.79,
+      "fraction_disordered": 0.19,
+      "has_clash": false,
+      "full_data_path": "/Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50/fold_cosmos_gene_ala_cdc50_full_data_1.json"
+    },
+    {
+      "model_index": 2,
+      "model_path": "/Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50/fold_cosmos_gene_ala_cdc50_model_2.cif",
+      "summary_path": "/Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50/fold_cosmos_gene_ala_cdc50_summary_confidences_2.json",
+      "ranking_score": 0.87,
+      "ptm": 0.78,
+      "fraction_disordered": 0.18,
+      "has_clash": false,
+      "full_data_path": "/Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50/fold_cosmos_gene_ala_cdc50_full_data_2.json"
+    },
+    {
+      "model_index": 3,
+      "model_path": "/Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50/fold_cosmos_gene_ala_cdc50_model_3.cif",
+      "summary_path": "/Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50/fold_cosmos_gene_ala_cdc50_summary_confidences_3.json",
+      "ranking_score": 0.87,
+      "ptm": 0.78,
+      "fraction_disordered": 0.18,
+      "has_clash": false,
+      "full_data_path": "/Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50/fold_cosmos_gene_ala_cdc50_full_data_3.json"
+    },
+    {
+      "model_index": 4,
+      "model_path": "/Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50/fold_cosmos_gene_ala_cdc50_model_4.cif",
+      "summary_path": "/Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50/fold_cosmos_gene_ala_cdc50_summary_confidences_4.json",
+      "ranking_score": 0.87,
+      "ptm": 0.78,
+      "fraction_disordered": 0.18,
+      "has_clash": false,
+      "full_data_path": "/Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50/fold_cosmos_gene_ala_cdc50_full_data_4.json"
+    }
+  ],
+  "source_bundle_dir": "/Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50",
+  "source_job_request_path": "/Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50/fold_cosmos_gene_ala_cdc50_job_request.json"
+}

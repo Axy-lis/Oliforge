@@ -1,0 +1,57 @@
+identifier: ala1_like
+gene_id: ''
+protein_name: ALA1-like catalytic subunit
+sequence_path: /Users/vinayantiruvellore/Documents/COSMOS OliForge Addon/data/raw/sequences/ala1_like.fasta
+structure:
+  path: /Users/vinayantiruvellore/Documents/COSMOS OliForge Addon/data/raw/structures/ala1_like/ala1_like_alphafold_model_0.cif
+  chain_id: A
+  confidence_note: Full-length AlphaFold Server model imported without automatic cropping.
+  metadata:
+    source: alphafold_server
+    selected_model_index: 0
+    selection_mode: explicit_model_index
+    summary_confidence_path: /Users/vinayantiruvellore/Documents/COSMOS OliForge Addon/data/raw/structures/ala1_like/alphafold_summary_confidences_0.json
+    full_data_path: /Users/vinayantiruvellore/Documents/COSMOS OliForge Addon/data/raw/structures/ala1_like/alphafold_full_data_0.json
+    bundle_metadata_path: /Users/vinayantiruvellore/Documents/COSMOS OliForge Addon/data/raw/structures/ala1_like/alphafold_bundle_metadata.json
+hotspots:
+  - residue_id: '311'
+    rationale: Asp residue in the explicit DKTGT phosphorylation motif selected by the user.
+  - residue_id: '312'
+    rationale: Lys residue in the explicit DKTGT phosphorylation motif selected by the user.
+  - residue_id: '313'
+    rationale: Thr residue in the explicit DKTGT phosphorylation motif selected by the user.
+  - residue_id: '314'
+    rationale: Gly residue in the explicit DKTGT phosphorylation motif selected by the user.
+  - residue_id: '315'
+    rationale: Thr residue in the explicit DKTGT phosphorylation motif selected by the user.
+notes:
+- Primary hotspot set is the explicit DKTGT phosphorylation motif chosen by the user.
+- This is an active-site-targeting hypothesis, not an automatically inferred surface patch.
+- No automatic domain crop was applied. Full-length ala1_like is preserved until an explicit
+  crop is chosen.
+excluded_residues: []
+example_only: false
+design:
+  objective: Design mini-protein binders against the explicit DKTGT catalytic phosphorylation motif.
+  rfdiffusion:
+    target_contig: A1-1037
+    binder_contig: null
+    num_designs: 3
+  proteinmpnn:
+    binder_chain_id: null
+    sequences_per_backbone: 4
+    sampling_temp: '0.1'
+  complex_prediction:
+    target_chain_id: A
+metadata:
+  source_bundle_dir: /Users/vinayantiruvellore/Downloads/fold_2026_07_22_14_45
+  imported_on: '2026-07-24'
+  source_job_name: 2026-07-22_14:45
+  selected_model_index: 0
+  selection_details:
+    selection_mode: explicit_model_index
+    selected_model_index: 0
+  catalytic_motif:
+    sequence: DKTGT
+    start_1_based: 311
+    end_1_based: 315

@@ -1,0 +1,62 @@
+{
+  "job_name": "2026-07-22_14:45",
+  "sequence_length": 1037,
+  "selection": {
+    "selection_mode": "explicit_model_index",
+    "selected_model_index": 0
+  },
+  "available_models": [
+    {
+      "model_index": 0,
+      "model_path": "/Users/vinayantiruvellore/Downloads/fold_2026_07_22_14_45/fold_2026_07_22_14_45_model_0.cif",
+      "summary_path": "/Users/vinayantiruvellore/Downloads/fold_2026_07_22_14_45/fold_2026_07_22_14_45_summary_confidences_0.json",
+      "ranking_score": 0.88,
+      "ptm": 0.84,
+      "fraction_disordered": 0.08,
+      "has_clash": false,
+      "full_data_path": "/Users/vinayantiruvellore/Downloads/fold_2026_07_22_14_45/fold_2026_07_22_14_45_full_data_0.json"
+    },
+    {
+      "model_index": 1,
+      "model_path": "/Users/vinayantiruvellore/Downloads/fold_2026_07_22_14_45/fold_2026_07_22_14_45_model_1.cif",
+      "summary_path": "/Users/vinayantiruvellore/Downloads/fold_2026_07_22_14_45/fold_2026_07_22_14_45_summary_confidences_1.json",
+      "ranking_score": 0.88,
+      "ptm": 0.84,
+      "fraction_disordered": 0.08,
+      "has_clash": false,
+      "full_data_path": "/Users/vinayantiruvellore/Downloads/fold_2026_07_22_14_45/fold_2026_07_22_14_45_full_data_1.json"
+    },
+    {
+      "model_index": 2,
+      "model_path": "/Users/vinayantiruvellore/Downloads/fold_2026_07_22_14_45/fold_2026_07_22_14_45_model_2.cif",
+      "summary_path": "/Users/vinayantiruvellore/Downloads/fold_2026_07_22_14_45/fold_2026_07_22_14_45_summary_confidences_2.json",
+      "ranking_score": 0.88,
+      "ptm": 0.84,
+      "fraction_disordered": 0.08,
+      "has_clash": false,
+      "full_data_path": "/Users/vinayantiruvellore/Downloads/fold_2026_07_22_14_45/fold_2026_07_22_14_45_full_data_2.json"
+    },
+    {
+      "model_index": 3,
+      "model_path": "/Users/vinayantiruvellore/Downloads/fold_2026_07_22_14_45/fold_2026_07_22_14_45_model_3.cif",
+      "summary_path": "/Users/vinayantiruvellore/Downloads/fold_2026_07_22_14_45/fold_2026_07_22_14_45_summary_confidences_3.json",
+      "ranking_score": 0.88,
+      "ptm": 0.84,
+      "fraction_disordered": 0.08,
+      "has_clash": false,
+      "full_data_path": "/Users/vinayantiruvellore/Downloads/fold_2026_07_22_14_45/fold_2026_07_22_14_45_full_data_3.json"
+    },
+    {
+      "model_index": 4,
+      "model_path": "/Users/vinayantiruvellore/Downloads/fold_2026_07_22_14_45/fold_2026_07_22_14_45_model_4.cif",
+      "summary_path": "/Users/vinayantiruvellore/Downloads/fold_2026_07_22_14_45/fold_2026_07_22_14_45_summary_confidences_4.json",
+      "ranking_score": 0.87,
+      "ptm": 0.83,
+      "fraction_disordered": 0.08,
+      "has_clash": false,
+      "full_data_path": "/Users/vinayantiruvellore/Downloads/fold_2026_07_22_14_45/fold_2026_07_22_14_45_full_data_4.json"
+    }
+  ],
+  "source_bundle_dir": "/Users/vinayantiruvellore/Downloads/fold_2026_07_22_14_45",
+  "source_job_request_path": "/Users/vinayantiruvellore/Downloads/fold_2026_07_22_14_45/fold_2026_07_22_14_45_job_request.json"
+}
