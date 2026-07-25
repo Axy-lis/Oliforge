@@ -17,8 +17,8 @@ python3 -m oliforge.cli import-alphafold-server --bundle-dir path/to/af_bundle -
 python3 -m oliforge.cli validate-fasta path/to/target.fasta
 python3 -m oliforge.cli validate-structure path/to/target.pdb --chain A
 python3 -m oliforge.cli map-residues path/to/target.pdb --chain A --output residue_map.json
-python3 -m oliforge.cli prepare-target --target-config configs/targets/ala1_like.yaml
-python3 -m oliforge.cli smoke-run --target-config configs/targets/ala1_like.yaml --dry-run
+python3 -m oliforge.cli prepare-target --target-config configs/targets/alis.yaml
+python3 -m oliforge.cli smoke-run --target-config configs/targets/alis.yaml --dry-run
 ```
 
 ## What Is Safe Right Now
@@ -43,5 +43,5 @@ python3 -m oliforge.cli smoke-run --target-config configs/targets/ala1_like.yaml
 ## Notes
 
 - Imported target configs preserve the full AlphaFold model by default and intentionally leave hotspots empty until you define them explicitly.
-- The current primary target is `ala1_like`; its hotspot set is the explicit `DKTGT` motif at residues `311-315`.
+- The current primary target is `alis`; its first rerun uses the ectodomain crop `A76-A309` and hotspot patch `A195,A196,A197,A198,A200`.
 - Every CLI command writes a manifest to `runs/` so you can track exactly what was attempted and what remains missing.

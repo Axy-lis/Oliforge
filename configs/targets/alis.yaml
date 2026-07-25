@@ -1,26 +1,62 @@
 identifier: alis
 gene_id: COSMOS_gene_ala_cdc50
 protein_name: ALIS / CDC50-like target
-sequence_path: /Users/vinayantiruvellore/Documents/COSMOS OliForge Addon/data/raw/sequences/alis.fasta
+sequence_path: ../../data/raw/sequences/alis.fasta
 structure:
-  path: /Users/vinayantiruvellore/Documents/COSMOS OliForge Addon/data/raw/structures/alis/alis_alphafold_model_0.cif
+  path: ../../data/raw/structures/alis/alis_alphafold_model_0.cif
   chain_id: A
-  confidence_note: Full-length AlphaFold Server model imported without automatic cropping.
+  domain_start: 76
+  domain_end: 309
+  confidence_note: ALIS ectodomain crop selected for the Colab binder-design rerun.
   metadata:
     source: alphafold_server
     selected_model_index: 0
     selection_mode: highest_ranking_score_then_lowest_index
-    summary_confidence_path: /Users/vinayantiruvellore/Documents/COSMOS OliForge Addon/data/raw/structures/alis/alphafold_summary_confidences_0.json
-    full_data_path: /Users/vinayantiruvellore/Documents/COSMOS OliForge Addon/data/raw/structures/alis/alphafold_full_data_0.json
-    bundle_metadata_path: /Users/vinayantiruvellore/Documents/COSMOS OliForge Addon/data/raw/structures/alis/alphafold_bundle_metadata.json
-hotspots: []
+    summary_confidence_path: ../../data/raw/structures/alis/alphafold_summary_confidences_0.json
+    full_data_path: ../../data/raw/structures/alis/alphafold_full_data_0.json
+    bundle_metadata_path: ../../data/raw/structures/alis/alphafold_bundle_metadata.json
+hotspots:
+  - residue_id: '195'
+    rationale: Exposed high-confidence ALIS ectodomain residue in the selected non-glycosylation patch.
+  - residue_id: '196'
+    rationale: Exposed high-confidence ALIS ectodomain residue in the selected non-glycosylation patch.
+  - residue_id: '197'
+    rationale: Exposed high-confidence ALIS ectodomain residue in the selected non-glycosylation patch.
+  - residue_id: '198'
+    rationale: Exposed high-confidence ALIS ectodomain residue in the selected non-glycosylation patch.
+  - residue_id: '200'
+    rationale: Exposed high-confidence ALIS ectodomain residue in the selected non-glycosylation patch.
 notes:
-- No hotspots are defined yet. Binder generation must remain blocked until explicit
-  residues are supplied.
-- No automatic domain crop was applied. Full-length ALIS is preserved until an explicit
-  crop is chosen.
-excluded_residues: []
+- Primary target is the ALIS ectodomain, not the ALA1-like catalytic subunit.
+- Crop A76-A309 keeps the modeled ectodomain and excludes terminal/TM-adjacent regions.
+- Hotspots A195,A196,A197,A198,A200 were selected from exposed high-confidence residues
+  while excluding N-X-S/T glycosylation sequons and glycine/proline hotspot anchors.
+excluded_residues:
+  - '110'
+  - '111'
+  - '112'
+  - '187'
+  - '188'
+  - '189'
+  - '229'
+  - '230'
+  - '231'
+  - '239'
+  - '240'
+  - '241'
 example_only: false
+design:
+  objective: Design mini-protein binders against an exposed ALIS ectodomain patch.
+  rfdiffusion:
+    target_contig: A76-309
+    binder_contig: 55-65
+    num_designs: 8
+  proteinmpnn:
+    binder_chain_id: null
+    sequences_per_backbone: 8
+    sampling_temp: '0.1'
+  complex_prediction:
+    target_chain_id: A
 metadata:
   source_bundle_dir: /Users/vinayantiruvellore/Downloads/fold_cosmos_gene_ala_cdc50
   imported_on: '2026-07-21'
@@ -33,3 +69,19 @@ metadata:
     tied_model_indices:
     - 0
     - 1
+  glycosylation_sequons:
+    - start_1_based: 110
+      sequence: NKS
+    - start_1_based: 187
+      sequence: NDT
+    - start_1_based: 229
+      sequence: NIT
+    - start_1_based: 239
+      sequence: NIS
+  hotspot_selection:
+    crop: A76-A309
+    excluded_ranges: 1-75,310-346
+    excluded_residue_types: glycine,proline
+    min_plddt: 80
+    min_relative_sasa: 0.35
+    selected_patch: A195,A196,A197,A198,A200
